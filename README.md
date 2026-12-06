@@ -2,6 +2,8 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050505,50:6d28d9,100:9D00FF&text=CAIO%20FELIX&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="CAIO FELIX"/>
 
+<div align="center"> <img width="100%" src="./Assets/banner.svg" alt="Terminal: whoami — Caio Felix · Back-end Java, Dados e Indústria 4.0 · Resende, RJ"/>
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=16&duration=3200&pause=1200&color=C77DFF&center=true&vCenter=true&width=900&height=50&lines=System.out.println%28%22HELLO+WORLD!%22%29%3B;DO+CH%C3%83O+DE+F%C3%81BRICA+AO+BACK-END;QUALIDADE+%2B+C%C3%93DIGO+%3D+IND%C3%9ASTRIA+4.0;JAVA+%7C+PYTHON+%7C+SQL+%7C+POWER+PLATFORM;PR%C3%93XIMA+PARADA:+SISTEMAS+PARA+CAMINH%C3%95ES" alt="Typing SVG"/></a>
 
 <img src="https://img.shields.io/badge/BASE-Resende%2C%20RJ-9D00FF?style=for-the-badge&labelColor=0D0221" alt="Base: Resende, RJ"/>
