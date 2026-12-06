@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/BASE-Resende%2C%20RJ-9D00FF?style=for-the-badge&labelColor=0D0221" alt="Base: Resende, RJ"/>
 <img src="https://img.shields.io/badge/ATUALMENTE-Desenvolvedor%20%40%20Powertrain-9D00FF?style=for-the-badge&labelColor=0D0221" alt="Atualmente: Desenvolvedor na Powertrain"/>
 <img src="https://img.shields.io/badge/STATUS-Aberto%20a%20est%C3%A1gio-9D00FF?style=for-the-badge&labelColor=0D0221" alt="Status: aberto a estágio"/>
-<img src="https://img.shields.io/badge/APRENDENDO-C%20%2B%20Rede%20CAN-9D00FF?style=for-the-badge&labelColor=0D0221" alt="Aprendendo: C e Sistemas Embarcados"/>
+<img src="https://img.shields.io/badge/APRENDENDO-C%20%2B%20Sistemas%20Embarcados-9D00FF?style=for-the-badge&labelColor=0D0221" alt="Aprendendo: C e Sistemas Embarcados"/>
 <img src="https://komarev.com/ghpvc/?username=0XFlugel755&label=VISITAS&color=9D00FF&style=for-the-badge" alt="Visitas ao perfil"/>
  
 </div>
