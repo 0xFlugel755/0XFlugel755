@@ -18,7 +18,7 @@
 > 💡 Desde criança eu queria entender o que acontece **por trás das telas**. Comecei em **2022** como autodidata em Python, migrei para o **Java** e ele virou minha linguagem favorita.
 >
 > Hoje eu fico entre dois mundos: o **chão de fábrica**, onde trabalho com Qualidade numa linha de montagem de motores, e o **código**, onde transformo os problemas que vejo lá em sistemas. Gosto de elétrica, de hardware e de automatizar tudo o que é repetitivo.
-
+<!--
 ```java
 import java.util.List;
 
@@ -50,7 +50,7 @@ public record Desenvolvedor(
 ```
 
 <br>
-
+-->
 ### 💼 Experiência
 
 <div align="center">
