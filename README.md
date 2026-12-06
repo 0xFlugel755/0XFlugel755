@@ -67,7 +67,7 @@ public record Desenvolvedor(
 
 <br>
 
-### 🛠️ Projetos
+### 🛠️ Projetos Paralelos
 
 <div align="center">
 
