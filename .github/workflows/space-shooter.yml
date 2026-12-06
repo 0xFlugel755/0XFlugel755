@@ -1,0 +1,23 @@
+name: Atualizar Space Shooter
+
+on:
+  schedule:
+    - cron: '0 3 * * *'   # todo dia à meia-noite (horário de Brasília)
+  workflow_dispatch:       # permite rodar manualmente pela aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update-game:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2   # necessário para o action reaproveitar o commit anterior
+
+      - uses: czl9707/gh-space-shooter@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          output-path: 'Assets/space-shooter.gif'
+          strategy: 'random'
