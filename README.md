@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050505,50:6d28d9,100:9D00FF&text=CAIO%20FELIX&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="CAIO FELIX"/>
+<!--<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050505,50:6d28d9,100:9D00FF&text=CAIO%20FELIX&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="CAIO FELIX"/>-->
 
 <div align="center"> <img width="100%" src="./Assets/banner.svg" alt="Terminal: whoami — Caio Felix · Back-end Java, Dados e Indústria 4.0 · Resende, RJ"/>
 
