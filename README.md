@@ -154,7 +154,7 @@ public record Desenvolvedor(
  
 <div align="center">
  
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTUwZWw1MnZ4Zm5qZGZxOTVycWYxcDU5a2hwdXA3N2h3cTg4NmF3YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/a5viI92PAF89q/giphy.gif" alt="Batman pensando" width="70" align="middle"/> 💬 *Dúvidas, sugestões ou propostas? Fala comigo:*
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTUwZWw1MnZ4Zm5qZGZxOTVycWYxcDU5a2hwdXA3N2h3cTg4NmF3YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/a5viI92PAF89q/giphy.gif" alt="Batman pensando" width="70" align="middle"/> *Dúvidas, sugestões ou propostas? Fala comigo:*
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caio-felix-5965032a7)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/caiozzyn.05/)
